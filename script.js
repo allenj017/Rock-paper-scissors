@@ -38,19 +38,7 @@ function playGame() {
     }
 }
 
-    let roundCounter = 0;
-    while (roundCounter < 5) {
-        playRound(getHumanChoice(), getComputerChoice())
-        roundCounter += 1;
-    }
-
-    if (humanScore == computerScore) {
-        console.log("Tie")
-    } else if (humanScore > computerScore) {
-        console.log("You won!")
-    } else {
-        console.log("You lost!")
-    }
+    
 
 }
 

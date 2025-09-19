@@ -13,21 +13,6 @@ function getHumanChoice () {
 }
 
 
-
-
-
-function playGame() {
-    let humanScore = 0;
-    let computerScore = 0;
-
-   
-
-}
-
-
-
-
-
 const buttons = document.querySelectorAll("button");
 
 buttons.forEach((button) => {
@@ -42,16 +27,38 @@ buttons.forEach((button) => {
 
 
 
+const div = document.querySelector("#results");
+
+
+
+
+
+
+
+
+
  function playRound(humanChoice, computerChoice) {
     if (humanChoice === computerChoice) {
-        console.log(`Draw. You both selected ${humanChoice}`);
+        div.textContent = `Draw. You both selected ${humanChoice}`;
     } else if (humanChoice == "Rock" && computerChoice == "Scissors") {
-        console.log("You win! Rock beats Scissors")
+        div.textContent = "You win! Rock beats Scissors";
     } else if (humanChoice == "Paper" && computerChoice == "Rock") {
-        console.log("You win! Paper beats Rock.");
+        div.textContent = "You win! Paper beats Rock.";
     } else if (humanChoice == "Scissors" && computerChoice == "Paper") {
-        console.log("You win! Scissors beats Paper");
+        div.textContent = "You win! Scissors beats Paper";
     } else {
-        console.log(`You lose! ${computerChoice} beats ${humanChoice}`);
+        div.textContent = `You lose! ${computerChoice} beats ${humanChoice}`;
     }
+}
+
+
+
+
+
+function playGame() {
+    let humanScore = 0;
+    let computerScore = 0;
+
+   
+
 }
